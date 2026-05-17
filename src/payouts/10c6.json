@@ -1,0 +1,6734 @@
+{
+  "minUnitBet": {
+    "amount": 2100,
+    "minPayout": 27225,
+    "maxPayout": 9350000
+  },
+  "maxUnitBet": {
+    "amount": 78430,
+    "minPayout": 5142500,
+    "maxPayout": 9999000
+  },
+  "potentialPayouts": [
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 935000,
+      "minUnitBetPayout": 9350000,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 9350000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 841500,
+      "minUnitBetPayout": 8415000,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 8415000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 841500,
+      "minUnitBetPayout": 8415000,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 8415000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 765000,
+      "minUnitBetPayout": 7650000,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 7650000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 748000,
+      "minUnitBetPayout": 7480000,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 7480000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 748000,
+      "minUnitBetPayout": 7480000,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 7480000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 680000,
+      "minUnitBetPayout": 6800000,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 6800000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 673200,
+      "minUnitBetPayout": 6732000,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 6732000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 612000,
+      "minUnitBetPayout": 6120000,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 6120000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 612000,
+      "minUnitBetPayout": 6120000,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 6120000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 514250,
+      "minUnitBetPayout": 5142500,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 5142500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 514250,
+      "minUnitBetPayout": 5142500,
+      "maxUnitBetAmount": 10,
+      "maxUnitBetPayout": 5142500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 467500,
+      "minUnitBetPayout": 4675000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 9350000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 462825,
+      "minUnitBetPayout": 4628250,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        }
+      ],
+      "combineOdds": 420750,
+      "minUnitBetPayout": 4207500,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 8415000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 420750,
+      "minUnitBetPayout": 4207500,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 8415000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 420750,
+      "minUnitBetPayout": 4207500,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 8415000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 411400,
+      "minUnitBetPayout": 4114000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 8228000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 411400,
+      "minUnitBetPayout": 4114000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 8228000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 411400,
+      "minUnitBetPayout": 4114000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 8228000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 374000,
+      "minUnitBetPayout": 3740000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 7480000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 374000,
+      "minUnitBetPayout": 3740000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 7480000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 374000,
+      "minUnitBetPayout": 3740000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 7480000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 374000,
+      "minUnitBetPayout": 3740000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 7480000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 370260,
+      "minUnitBetPayout": 3702600,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 7405200
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 336600,
+      "minUnitBetPayout": 3366000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 6732000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 336600,
+      "minUnitBetPayout": 3366000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 6732000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 336600,
+      "minUnitBetPayout": 3366000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 6732000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 336600,
+      "minUnitBetPayout": 3366000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 6732000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 336600,
+      "minUnitBetPayout": 3366000,
+      "maxUnitBetAmount": 20,
+      "maxUnitBetPayout": 6732000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 329120,
+      "minUnitBetPayout": 3291200,
+      "maxUnitBetAmount": 30,
+      "maxUnitBetPayout": 9873600
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 306000,
+      "minUnitBetPayout": 3060000,
+      "maxUnitBetAmount": 30,
+      "maxUnitBetPayout": 9180000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 299200,
+      "minUnitBetPayout": 2992000,
+      "maxUnitBetAmount": 30,
+      "maxUnitBetPayout": 8976000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 299200,
+      "minUnitBetPayout": 2992000,
+      "maxUnitBetAmount": 30,
+      "maxUnitBetPayout": 8976000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 269280,
+      "minUnitBetPayout": 2692800,
+      "maxUnitBetAmount": 30,
+      "maxUnitBetPayout": 8078400
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 257125,
+      "minUnitBetPayout": 2571250,
+      "maxUnitBetAmount": 30,
+      "maxUnitBetPayout": 7713750
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 247500,
+      "minUnitBetPayout": 2475000,
+      "maxUnitBetAmount": 40,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 231412.5,
+      "minUnitBetPayout": 2314125,
+      "maxUnitBetAmount": 40,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 231412.5,
+      "minUnitBetPayout": 2314125,
+      "maxUnitBetAmount": 40,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 226270,
+      "minUnitBetPayout": 2262700,
+      "maxUnitBetAmount": 40,
+      "maxUnitBetPayout": 9050800
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 220000,
+      "minUnitBetPayout": 2200000,
+      "maxUnitBetAmount": 40,
+      "maxUnitBetPayout": 8800000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 210375,
+      "minUnitBetPayout": 2103750,
+      "maxUnitBetAmount": 40,
+      "maxUnitBetPayout": 8415000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        }
+      ],
+      "combineOdds": 205700,
+      "minUnitBetPayout": 2057000,
+      "maxUnitBetAmount": 40,
+      "maxUnitBetPayout": 8228000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 205700,
+      "minUnitBetPayout": 2057000,
+      "maxUnitBetAmount": 40,
+      "maxUnitBetPayout": 8228000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 205700,
+      "minUnitBetPayout": 2057000,
+      "maxUnitBetAmount": 40,
+      "maxUnitBetPayout": 8228000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 205700,
+      "minUnitBetPayout": 2057000,
+      "maxUnitBetAmount": 40,
+      "maxUnitBetPayout": 8228000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 205700,
+      "minUnitBetPayout": 2057000,
+      "maxUnitBetAmount": 40,
+      "maxUnitBetPayout": 8228000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 198000,
+      "minUnitBetPayout": 1980000,
+      "maxUnitBetAmount": 50,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 198000,
+      "minUnitBetPayout": 1980000,
+      "maxUnitBetAmount": 50,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 187000,
+      "minUnitBetPayout": 1870000,
+      "maxUnitBetAmount": 50,
+      "maxUnitBetPayout": 9350000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        }
+      ],
+      "combineOdds": 185130,
+      "minUnitBetPayout": 1851300,
+      "maxUnitBetAmount": 50,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        }
+      ],
+      "combineOdds": 185130,
+      "minUnitBetPayout": 1851300,
+      "maxUnitBetAmount": 50,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 185130,
+      "minUnitBetPayout": 1851300,
+      "maxUnitBetAmount": 50,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 185130,
+      "minUnitBetPayout": 1851300,
+      "maxUnitBetAmount": 50,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 180000,
+      "minUnitBetPayout": 1800000,
+      "maxUnitBetAmount": 50,
+      "maxUnitBetPayout": 9000000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        }
+      ],
+      "combineOdds": 168300,
+      "minUnitBetPayout": 1683000,
+      "maxUnitBetAmount": 50,
+      "maxUnitBetPayout": 8415000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 168300,
+      "minUnitBetPayout": 1683000,
+      "maxUnitBetAmount": 50,
+      "maxUnitBetPayout": 8415000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 168300,
+      "minUnitBetPayout": 1683000,
+      "maxUnitBetAmount": 50,
+      "maxUnitBetPayout": 8415000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 164560,
+      "minUnitBetPayout": 1645600,
+      "maxUnitBetAmount": 60,
+      "maxUnitBetPayout": 9873600
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 164560,
+      "minUnitBetPayout": 1645600,
+      "maxUnitBetAmount": 60,
+      "maxUnitBetPayout": 9873600
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 164560,
+      "minUnitBetPayout": 1645600,
+      "maxUnitBetAmount": 60,
+      "maxUnitBetPayout": 9873600
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 151250,
+      "minUnitBetPayout": 1512500,
+      "maxUnitBetAmount": 60,
+      "maxUnitBetPayout": 9075000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 149600,
+      "minUnitBetPayout": 1496000,
+      "maxUnitBetAmount": 60,
+      "maxUnitBetPayout": 8976000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 148104,
+      "minUnitBetPayout": 1481040,
+      "maxUnitBetAmount": 60,
+      "maxUnitBetPayout": 8886240
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 136125,
+      "minUnitBetPayout": 1361250,
+      "maxUnitBetAmount": 70,
+      "maxUnitBetPayout": 9528750
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 136125,
+      "minUnitBetPayout": 1361250,
+      "maxUnitBetAmount": 70,
+      "maxUnitBetPayout": 9528750
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 134640,
+      "minUnitBetPayout": 1346400,
+      "maxUnitBetAmount": 70,
+      "maxUnitBetPayout": 9424800
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 134640,
+      "minUnitBetPayout": 1346400,
+      "maxUnitBetAmount": 70,
+      "maxUnitBetPayout": 9424800
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 123750,
+      "minUnitBetPayout": 1237500,
+      "maxUnitBetAmount": 80,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 121000,
+      "minUnitBetPayout": 1210000,
+      "maxUnitBetAmount": 80,
+      "maxUnitBetPayout": 9680000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 121000,
+      "minUnitBetPayout": 1210000,
+      "maxUnitBetAmount": 80,
+      "maxUnitBetPayout": 9680000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 121000,
+      "minUnitBetPayout": 1210000,
+      "maxUnitBetAmount": 80,
+      "maxUnitBetPayout": 9680000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 113135,
+      "minUnitBetPayout": 1131350,
+      "maxUnitBetAmount": 80,
+      "maxUnitBetPayout": 9050800
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 113135,
+      "minUnitBetPayout": 1131350,
+      "maxUnitBetAmount": 80,
+      "maxUnitBetPayout": 9050800
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 110000,
+      "minUnitBetPayout": 1100000,
+      "maxUnitBetAmount": 90,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 108900,
+      "minUnitBetPayout": 1089000,
+      "maxUnitBetAmount": 90,
+      "maxUnitBetPayout": 9801000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 108900,
+      "minUnitBetPayout": 1089000,
+      "maxUnitBetAmount": 90,
+      "maxUnitBetPayout": 9801000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 108900,
+      "minUnitBetPayout": 1089000,
+      "maxUnitBetAmount": 90,
+      "maxUnitBetPayout": 9801000
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 105187.5,
+      "minUnitBetPayout": 1051875,
+      "maxUnitBetAmount": 90,
+      "maxUnitBetPayout": 9466875
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 102850,
+      "minUnitBetPayout": 1028500,
+      "maxUnitBetAmount": 90,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 101821.5,
+      "minUnitBetPayout": 1018215,
+      "maxUnitBetAmount": 90,
+      "maxUnitBetPayout": 9163935
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 99000,
+      "minUnitBetPayout": 990000,
+      "maxUnitBetAmount": 100,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 99000,
+      "minUnitBetPayout": 990000,
+      "maxUnitBetAmount": 100,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 99000,
+      "minUnitBetPayout": 990000,
+      "maxUnitBetAmount": 100,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 99000,
+      "minUnitBetPayout": 990000,
+      "maxUnitBetAmount": 100,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 96800,
+      "minUnitBetPayout": 968000,
+      "maxUnitBetAmount": 100,
+      "maxUnitBetPayout": 9680000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 96800,
+      "minUnitBetPayout": 968000,
+      "maxUnitBetAmount": 100,
+      "maxUnitBetPayout": 9680000
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 93500,
+      "minUnitBetPayout": 935000,
+      "maxUnitBetAmount": 100,
+      "maxUnitBetPayout": 9350000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 92565,
+      "minUnitBetPayout": 925650,
+      "maxUnitBetAmount": 100,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 92565,
+      "minUnitBetPayout": 925650,
+      "maxUnitBetAmount": 100,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 90508,
+      "minUnitBetPayout": 905080,
+      "maxUnitBetAmount": 110,
+      "maxUnitBetPayout": 9955880
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 88000,
+      "minUnitBetPayout": 880000,
+      "maxUnitBetAmount": 110,
+      "maxUnitBetPayout": 9680000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 87120,
+      "minUnitBetPayout": 871200,
+      "maxUnitBetAmount": 110,
+      "maxUnitBetPayout": 9583200
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 84150,
+      "minUnitBetPayout": 841500,
+      "maxUnitBetAmount": 110,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 84150,
+      "minUnitBetPayout": 841500,
+      "maxUnitBetAmount": 110,
+      "maxUnitBetPayout": 9256500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 82280,
+      "minUnitBetPayout": 822800,
+      "maxUnitBetAmount": 120,
+      "maxUnitBetPayout": 9873600
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 82280,
+      "minUnitBetPayout": 822800,
+      "maxUnitBetAmount": 120,
+      "maxUnitBetPayout": 9873600
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 79200,
+      "minUnitBetPayout": 792000,
+      "maxUnitBetAmount": 120,
+      "maxUnitBetPayout": 9504000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 79200,
+      "minUnitBetPayout": 792000,
+      "maxUnitBetAmount": 120,
+      "maxUnitBetPayout": 9504000
+    },
+    {
+      "combination": [
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 76500,
+      "minUnitBetPayout": 765000,
+      "maxUnitBetAmount": 130,
+      "maxUnitBetPayout": 9945000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 74052,
+      "minUnitBetPayout": 740520,
+      "maxUnitBetAmount": 130,
+      "maxUnitBetPayout": 9626760
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 68062.5,
+      "minUnitBetPayout": 680625,
+      "maxUnitBetAmount": 140,
+      "maxUnitBetPayout": 9528750
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 66550,
+      "minUnitBetPayout": 665500,
+      "maxUnitBetAmount": 150,
+      "maxUnitBetPayout": 9982500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 66550,
+      "minUnitBetPayout": 665500,
+      "maxUnitBetAmount": 150,
+      "maxUnitBetPayout": 9982500
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 64281.25,
+      "minUnitBetPayout": 642812.5,
+      "maxUnitBetAmount": 150,
+      "maxUnitBetPayout": 9642187.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 60500,
+      "minUnitBetPayout": 605000,
+      "maxUnitBetAmount": 160,
+      "maxUnitBetPayout": 9680000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 60500,
+      "minUnitBetPayout": 605000,
+      "maxUnitBetAmount": 160,
+      "maxUnitBetPayout": 9680000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 59895,
+      "minUnitBetPayout": 598950,
+      "maxUnitBetAmount": 160,
+      "maxUnitBetPayout": 9583200
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 57853.125,
+      "minUnitBetPayout": 578531.25,
+      "maxUnitBetAmount": 170,
+      "maxUnitBetPayout": 9835031.25
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 57853.125,
+      "minUnitBetPayout": 578531.25,
+      "maxUnitBetAmount": 170,
+      "maxUnitBetPayout": 9835031.25
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        }
+      ],
+      "combineOdds": 54450,
+      "minUnitBetPayout": 544500,
+      "maxUnitBetAmount": 180,
+      "maxUnitBetPayout": 9801000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 54450,
+      "minUnitBetPayout": 544500,
+      "maxUnitBetAmount": 180,
+      "maxUnitBetPayout": 9801000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 54450,
+      "minUnitBetPayout": 544500,
+      "maxUnitBetAmount": 180,
+      "maxUnitBetPayout": 9801000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 54450,
+      "minUnitBetPayout": 544500,
+      "maxUnitBetAmount": 180,
+      "maxUnitBetPayout": 9801000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 54450,
+      "minUnitBetPayout": 544500,
+      "maxUnitBetAmount": 180,
+      "maxUnitBetPayout": 9801000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 53240,
+      "minUnitBetPayout": 532400,
+      "maxUnitBetAmount": 180,
+      "maxUnitBetPayout": 9583200
+    },
+    {
+      "combination": [
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 52593.75,
+      "minUnitBetPayout": 525937.5,
+      "maxUnitBetAmount": 190,
+      "maxUnitBetPayout": 9992812.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 51425.00000000001,
+      "minUnitBetPayout": 514250.00000000006,
+      "maxUnitBetAmount": 190,
+      "maxUnitBetPayout": 9770750.000000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 51425,
+      "minUnitBetPayout": 514250,
+      "maxUnitBetAmount": 190,
+      "maxUnitBetPayout": 9770750
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 51425,
+      "minUnitBetPayout": 514250,
+      "maxUnitBetAmount": 190,
+      "maxUnitBetPayout": 9770750
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 49500,
+      "minUnitBetPayout": 495000,
+      "maxUnitBetAmount": 200,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 48400,
+      "minUnitBetPayout": 484000,
+      "maxUnitBetAmount": 200,
+      "maxUnitBetPayout": 9680000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 48400,
+      "minUnitBetPayout": 484000,
+      "maxUnitBetAmount": 200,
+      "maxUnitBetPayout": 9680000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 48400,
+      "minUnitBetPayout": 484000,
+      "maxUnitBetAmount": 200,
+      "maxUnitBetPayout": 9680000
+    },
+    {
+      "combination": [
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 46750,
+      "minUnitBetPayout": 467500,
+      "maxUnitBetAmount": 210,
+      "maxUnitBetPayout": 9817500
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 46282.5,
+      "minUnitBetPayout": 462825,
+      "maxUnitBetAmount": 210,
+      "maxUnitBetPayout": 9719325
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 46282.5,
+      "minUnitBetPayout": 462825,
+      "maxUnitBetAmount": 210,
+      "maxUnitBetPayout": 9719325
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 46282.5,
+      "minUnitBetPayout": 462825,
+      "maxUnitBetAmount": 210,
+      "maxUnitBetPayout": 9719325
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 43560,
+      "minUnitBetPayout": 435600,
+      "maxUnitBetAmount": 220,
+      "maxUnitBetPayout": 9583200
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 43560,
+      "minUnitBetPayout": 435600,
+      "maxUnitBetAmount": 220,
+      "maxUnitBetPayout": 9583200
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 43560,
+      "minUnitBetPayout": 435600,
+      "maxUnitBetAmount": 220,
+      "maxUnitBetPayout": 9583200
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 42075,
+      "minUnitBetPayout": 420750,
+      "maxUnitBetAmount": 230,
+      "maxUnitBetPayout": 9677250
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 42075,
+      "minUnitBetPayout": 420750,
+      "maxUnitBetAmount": 230,
+      "maxUnitBetPayout": 9677250
+    },
+    {
+      "combination": [
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 42075,
+      "minUnitBetPayout": 420750,
+      "maxUnitBetAmount": 230,
+      "maxUnitBetPayout": 9677250
+    },
+    {
+      "combination": [
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 42075,
+      "minUnitBetPayout": 420750,
+      "maxUnitBetAmount": 230,
+      "maxUnitBetPayout": 9677250
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 41140.00000000001,
+      "minUnitBetPayout": 411400.00000000006,
+      "maxUnitBetAmount": 240,
+      "maxUnitBetPayout": 9873600.000000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 41140,
+      "minUnitBetPayout": 411400,
+      "maxUnitBetAmount": 240,
+      "maxUnitBetPayout": 9873600
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 39600,
+      "minUnitBetPayout": 396000,
+      "maxUnitBetAmount": 250,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 37400,
+      "minUnitBetPayout": 374000,
+      "maxUnitBetAmount": 260,
+      "maxUnitBetPayout": 9724000
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 37026,
+      "minUnitBetPayout": 370260,
+      "maxUnitBetAmount": 270,
+      "maxUnitBetPayout": 9997020
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 33660,
+      "minUnitBetPayout": 336600,
+      "maxUnitBetAmount": 290,
+      "maxUnitBetPayout": 9761400
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 33660,
+      "minUnitBetPayout": 336600,
+      "maxUnitBetAmount": 290,
+      "maxUnitBetPayout": 9761400
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 33275,
+      "minUnitBetPayout": 332750,
+      "maxUnitBetAmount": 300,
+      "maxUnitBetPayout": 9982500
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 29947.5,
+      "minUnitBetPayout": 299475,
+      "maxUnitBetAmount": 330,
+      "maxUnitBetPayout": 9882675
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 29947.5,
+      "minUnitBetPayout": 299475,
+      "maxUnitBetAmount": 330,
+      "maxUnitBetPayout": 9882675
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 28926.5625,
+      "minUnitBetPayout": 289265.625,
+      "maxUnitBetAmount": 340,
+      "maxUnitBetPayout": 9835031.25
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 28283.750000000004,
+      "minUnitBetPayout": 282837.50000000006,
+      "maxUnitBetAmount": 350,
+      "maxUnitBetPayout": 9899312.500000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 28283.75,
+      "minUnitBetPayout": 282837.5,
+      "maxUnitBetAmount": 350,
+      "maxUnitBetPayout": 9899312.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 27225,
+      "minUnitBetPayout": 272250,
+      "maxUnitBetAmount": 360,
+      "maxUnitBetPayout": 9801000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 26620,
+      "minUnitBetPayout": 266200,
+      "maxUnitBetAmount": 370,
+      "maxUnitBetPayout": 9849400
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 26620,
+      "minUnitBetPayout": 266200,
+      "maxUnitBetAmount": 370,
+      "maxUnitBetPayout": 9849400
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 25712.5,
+      "minUnitBetPayout": 257125,
+      "maxUnitBetAmount": 380,
+      "maxUnitBetPayout": 9770750
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 25712.5,
+      "minUnitBetPayout": 257125,
+      "maxUnitBetAmount": 380,
+      "maxUnitBetPayout": 9770750
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 25455.375,
+      "minUnitBetPayout": 254553.75,
+      "maxUnitBetAmount": 390,
+      "maxUnitBetPayout": 9927596.25
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 24750,
+      "minUnitBetPayout": 247500,
+      "maxUnitBetAmount": 400,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 24200,
+      "minUnitBetPayout": 242000,
+      "maxUnitBetAmount": 410,
+      "maxUnitBetPayout": 9922000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 23958,
+      "minUnitBetPayout": 239580,
+      "maxUnitBetAmount": 410,
+      "maxUnitBetPayout": 9822780
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        }
+      ],
+      "combineOdds": 23141.25,
+      "minUnitBetPayout": 231412.5,
+      "maxUnitBetAmount": 430,
+      "maxUnitBetPayout": 9950737.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 23141.25,
+      "minUnitBetPayout": 231412.5,
+      "maxUnitBetAmount": 430,
+      "maxUnitBetPayout": 9950737.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 23141.25,
+      "minUnitBetPayout": 231412.5,
+      "maxUnitBetAmount": 430,
+      "maxUnitBetPayout": 9950737.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 23141.25,
+      "minUnitBetPayout": 231412.5,
+      "maxUnitBetAmount": 430,
+      "maxUnitBetPayout": 9950737.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 23141.25,
+      "minUnitBetPayout": 231412.5,
+      "maxUnitBetAmount": 430,
+      "maxUnitBetPayout": 9950737.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 22627,
+      "minUnitBetPayout": 226270,
+      "maxUnitBetAmount": 440,
+      "maxUnitBetPayout": 9955880
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 21780,
+      "minUnitBetPayout": 217800,
+      "maxUnitBetAmount": 450,
+      "maxUnitBetPayout": 9801000
+    },
+    {
+      "combination": [
+        {
+          "name": "Canada-Qatar",
+          "rate": 40
+        },
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 21780,
+      "minUnitBetPayout": 217800,
+      "maxUnitBetAmount": 450,
+      "maxUnitBetPayout": 9801000
+    },
+    {
+      "combination": [
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 21037.5,
+      "minUnitBetPayout": 210375,
+      "maxUnitBetAmount": 470,
+      "maxUnitBetPayout": 9887625
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 20570.000000000004,
+      "minUnitBetPayout": 205700.00000000003,
+      "maxUnitBetAmount": 480,
+      "maxUnitBetPayout": 9873600.000000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 20570.000000000004,
+      "minUnitBetPayout": 205700.00000000003,
+      "maxUnitBetAmount": 480,
+      "maxUnitBetPayout": 9873600.000000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 20570,
+      "minUnitBetPayout": 205700,
+      "maxUnitBetAmount": 480,
+      "maxUnitBetPayout": 9873600
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 18513,
+      "minUnitBetPayout": 185130,
+      "maxUnitBetAmount": 540,
+      "maxUnitBetPayout": 9997020
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 18513,
+      "minUnitBetPayout": 185130,
+      "maxUnitBetAmount": 540,
+      "maxUnitBetPayout": 9997020
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 18513,
+      "minUnitBetPayout": 185130,
+      "maxUnitBetAmount": 540,
+      "maxUnitBetPayout": 9997020
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 17015.625,
+      "minUnitBetPayout": 170156.25,
+      "maxUnitBetAmount": 580,
+      "maxUnitBetPayout": 9869062.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 16830,
+      "minUnitBetPayout": 168300,
+      "maxUnitBetAmount": 590,
+      "maxUnitBetPayout": 9929700
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 15125,
+      "minUnitBetPayout": 151250,
+      "maxUnitBetAmount": 660,
+      "maxUnitBetPayout": 9982500
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 14141.875000000002,
+      "minUnitBetPayout": 141418.75000000003,
+      "maxUnitBetAmount": 700,
+      "maxUnitBetPayout": 9899312.500000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        }
+      ],
+      "combineOdds": 13612.5,
+      "minUnitBetPayout": 136125,
+      "maxUnitBetAmount": 730,
+      "maxUnitBetPayout": 9937125
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 13612.5,
+      "minUnitBetPayout": 136125,
+      "maxUnitBetAmount": 730,
+      "maxUnitBetPayout": 9937125
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 13612.5,
+      "minUnitBetPayout": 136125,
+      "maxUnitBetAmount": 730,
+      "maxUnitBetPayout": 9937125
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 12727.6875,
+      "minUnitBetPayout": 127276.875,
+      "maxUnitBetAmount": 780,
+      "maxUnitBetPayout": 9927596.25
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 12727.6875,
+      "minUnitBetPayout": 127276.875,
+      "maxUnitBetAmount": 780,
+      "maxUnitBetPayout": 9927596.25
+    },
+    {
+      "combination": [
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 12375,
+      "minUnitBetPayout": 123750,
+      "maxUnitBetAmount": 800,
+      "maxUnitBetPayout": 9900000
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 12100.000000000002,
+      "minUnitBetPayout": 121000.00000000001,
+      "maxUnitBetAmount": 820,
+      "maxUnitBetPayout": 9922000.000000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 11570.625,
+      "minUnitBetPayout": 115706.25,
+      "maxUnitBetAmount": 860,
+      "maxUnitBetPayout": 9950737.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 11313.500000000002,
+      "minUnitBetPayout": 113135.00000000001,
+      "maxUnitBetAmount": 880,
+      "maxUnitBetPayout": 9955880.000000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 11313.5,
+      "minUnitBetPayout": 113135,
+      "maxUnitBetAmount": 880,
+      "maxUnitBetPayout": 9955880
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 10890,
+      "minUnitBetPayout": 108900,
+      "maxUnitBetAmount": 910,
+      "maxUnitBetPayout": 9909900
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 10890,
+      "minUnitBetPayout": 108900,
+      "maxUnitBetAmount": 910,
+      "maxUnitBetPayout": 9909900
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 10285,
+      "minUnitBetPayout": 102850,
+      "maxUnitBetAmount": 970,
+      "maxUnitBetPayout": 9976450
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 10182.150000000001,
+      "minUnitBetPayout": 101821.50000000001,
+      "maxUnitBetAmount": 980,
+      "maxUnitBetPayout": 9978507.000000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 9900,
+      "minUnitBetPayout": 99000,
+      "maxUnitBetAmount": 1010,
+      "maxUnitBetPayout": 9999000
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 9256.5,
+      "minUnitBetPayout": 92565,
+      "maxUnitBetAmount": 1080,
+      "maxUnitBetPayout": 9997020
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "France-Iraq",
+          "rate": 17
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 9256.5,
+      "minUnitBetPayout": 92565,
+      "maxUnitBetAmount": 1080,
+      "maxUnitBetPayout": 9997020
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 8318.750000000002,
+      "minUnitBetPayout": 83187.50000000001,
+      "maxUnitBetAmount": 1200,
+      "maxUnitBetPayout": 9982500.000000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 7486.875,
+      "minUnitBetPayout": 74868.75,
+      "maxUnitBetAmount": 1330,
+      "maxUnitBetPayout": 9957543.75
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 7486.875,
+      "minUnitBetPayout": 74868.75,
+      "maxUnitBetAmount": 1330,
+      "maxUnitBetPayout": 9957543.75
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 6806.25,
+      "minUnitBetPayout": 68062.5,
+      "maxUnitBetAmount": 1460,
+      "maxUnitBetPayout": 9937125
+    },
+    {
+      "combination": [
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 6806.25,
+      "minUnitBetPayout": 68062.5,
+      "maxUnitBetAmount": 1460,
+      "maxUnitBetPayout": 9937125
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 6655.000000000001,
+      "minUnitBetPayout": 66550.00000000001,
+      "maxUnitBetAmount": 1500,
+      "maxUnitBetPayout": 9982500.000000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 6655.000000000001,
+      "minUnitBetPayout": 66550.00000000001,
+      "maxUnitBetAmount": 1500,
+      "maxUnitBetPayout": 9982500.000000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 6050,
+      "minUnitBetPayout": 60500,
+      "maxUnitBetAmount": 1650,
+      "maxUnitBetPayout": 9982500
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 5989.5,
+      "minUnitBetPayout": 59895,
+      "maxUnitBetAmount": 1660,
+      "maxUnitBetPayout": 9942570
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        }
+      ],
+      "combineOdds": 5445,
+      "minUnitBetPayout": 54450,
+      "maxUnitBetAmount": 1830,
+      "maxUnitBetPayout": 9964350
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 5445,
+      "minUnitBetPayout": 54450,
+      "maxUnitBetAmount": 1830,
+      "maxUnitBetPayout": 9964350
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Iran-Belgium",
+          "rate": 10
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 5445,
+      "minUnitBetPayout": 54450,
+      "maxUnitBetAmount": 1830,
+      "maxUnitBetPayout": 9964350
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 3743.4375,
+      "minUnitBetPayout": 37434.375,
+      "maxUnitBetAmount": 2670,
+      "maxUnitBetPayout": 9994978.125
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 3327.5000000000005,
+      "minUnitBetPayout": 33275.00000000001,
+      "maxUnitBetAmount": 3000,
+      "maxUnitBetPayout": 9982500.000000002
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 2994.75,
+      "minUnitBetPayout": 29947.5,
+      "maxUnitBetAmount": 3330,
+      "maxUnitBetPayout": 9972517.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Czechia-Mexico",
+          "rate": 5.5
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 2994.75,
+      "minUnitBetPayout": 29947.5,
+      "maxUnitBetAmount": 3330,
+      "maxUnitBetPayout": 9972517.5
+    },
+    {
+      "combination": [
+        {
+          "name": "Brazil-Scotland",
+          "rate": 2.2
+        },
+        {
+          "name": "Netherlands-Sweden",
+          "rate": 4.5
+        },
+        {
+          "name": "USD-Paraguay",
+          "rate": 5
+        },
+        {
+          "name": "Uruguay-Spain",
+          "rate": 5
+        },
+        {
+          "name": "England-Ghana",
+          "rate": 4
+        },
+        {
+          "name": "Argentina-Algeria",
+          "rate": 2.75
+        }
+      ],
+      "combineOdds": 2722.5,
+      "minUnitBetPayout": 27225,
+      "maxUnitBetAmount": 3670,
+      "maxUnitBetPayout": 9991575
+    }
+  ]
+}
